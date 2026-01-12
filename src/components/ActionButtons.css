@@ -1,0 +1,97 @@
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  max-width: 400px;
+  padding: 0 2rem;
+}
+
+.action-buttons-column {
+  flex-direction: column;
+}
+
+.btn-start {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: white;
+  color: black;
+  font-size: 1.5rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin: 0 auto;
+}
+
+.btn-start:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.3);
+}
+
+.btn-start:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  flex: 1;
+  padding: 1.25rem;
+  background-color: white;
+  color: black;
+  font-size: 1.25rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(255, 255, 255, 0.3);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  flex: 1;
+  padding: 1.25rem;
+  background-color: transparent;
+  color: white;
+  font-size: 1.25rem;
+  font-weight: 500;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  border-color: rgba(255, 255, 255, 0.6);
+  background-color: rgba(255, 255, 255, 0.05);
+  transform: translateY(-2px);
+}
+
+.btn-secondary:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+  .btn-start {
+    width: 160px;
+    height: 160px;
+    font-size: 1.25rem;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    font-size: 1rem;
+    padding: 1rem;
+  }
+
+  .action-buttons {
+    padding: 0 1rem;
+  }
+}

@@ -1,0 +1,31 @@
+.today-focus {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.today-label {
+  font-size: 0.875rem;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 0.05em;
+}
+
+.today-value {
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: white;
+  font-variant-numeric: tabular-nums;
+  font-family: 'SF Mono', 'Monaco', 'Courier New', monospace;
+}
+
+@media (max-width: 480px) {
+  .today-label {
+    font-size: 0.75rem;
+  }
+
+  .today-value {
+    font-size: 1.5rem;
+  }
+}
